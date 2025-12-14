@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: iOS style rounded square -->
+  <rect x="10" y="10" width="492" height="492" rx="100" ry="100" fill="#1a1a1a" stroke="#333" stroke-width="10"/>
+  
+  <!-- Map Grid Pattern -->
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#333" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="492" height="492" rx="100" ry="100" fill="url(#grid)" />
+
+  <!-- Route Path (Dashed Orange) -->
+  <path d="M 120 380 Q 256 380 380 150" stroke="#ff9500" stroke-width="12" fill="none" stroke-dasharray="20,15" stroke-linecap="round"/>
+
+  <!-- Original Location (Green Dot) -->
+  <circle cx="120" cy="380" r="25" fill="#2ecc71" stroke="#fff" stroke-width="4"/>
+  
+  <!-- Pin (Red) -->
+  <g transform="translate(380, 150)">
+    <!-- Pin Head -->
+    <path d="M 0 0 C -30 0 -55 -25 -55 -55 C -55 -95 0 -130 0 -130 C 0 -130 55 -95 55 -55 C 55 -25 30 0 0 0 Z" fill="#e74c3c" stroke="#fff" stroke-width="4"/>
+    <!-- Pin Point -->
+    <path d="M 0 0 L 0 10" stroke="#e74c3c" stroke-width="4"/>
+    <!-- Inner Dot -->
+    <circle cx="0" cy="-55" r="15" fill="#7c1e15"/>
+  </g>
+  
+  <!-- Magnifying Glass (Forensic element) -->
+  <g transform="translate(256, 256) rotate(-45)">
+    <circle cx="0" cy="0" r="80" fill="none" stroke="#3498db" stroke-width="15"/>
+    <rect x="-10" y="80" width="20" height="80" rx="10" fill="#3498db"/>
+    <!-- Glass Reflection -->
+    <path d="M -50 -20 Q -40 -50 -10 -60" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+</svg>
